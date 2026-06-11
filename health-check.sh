@@ -13,8 +13,8 @@ YELLOW='\033[1;33m'
 NC='\033[0m'
 
 # Thresholds
-DISK_THRESHOLD=80
-LOAD_THRESHOLD=2.0
+DISK_THRESHOLD=70
+LOAD_THRESHOLD=1.5
 
 echo "============================================"
 echo "  HEALTH CHECK - $(hostname) - $(date +%H:%M:%S)"
